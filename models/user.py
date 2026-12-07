@@ -229,8 +229,6 @@ class Siswa(User, DapatEditProfil):
             self.foto = foto
 
     def lihat_semua_kelas(self) -> list[dict[str, Any]]:
-        """BARU: kelas aktif + kelas-kelas yang sudah ditamatkan (bertanda 'selesai').
-        Dipakai halaman Kelas dan pemilih kelas di halaman Jadwal."""
         hasil: KumpulanData[dict[str, Any]] = KumpulanData()
         sudah: set[int] = set()
         aktif = self.lihat_kelas()
